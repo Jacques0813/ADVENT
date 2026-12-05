@@ -1,0 +1,8 @@
+C:\Users\vanderwj.KERRIDGECS\Downloads\ADVENT\ADVENT\bin\Debug\ADVENT.exe.config
+C:\Users\vanderwj.KERRIDGECS\Downloads\ADVENT\ADVENT\bin\Debug\ADVENT.exe
+C:\Users\vanderwj.KERRIDGECS\Downloads\ADVENT\ADVENT\bin\Debug\ADVENT.pdb
+C:\Users\vanderwj.KERRIDGECS\Downloads\ADVENT\ADVENT\obj\Debug\ADVENT.csproj.AssemblyReference.cache
+C:\Users\vanderwj.KERRIDGECS\Downloads\ADVENT\ADVENT\obj\Debug\ADVENT.csproj.CoreCompileInputs.cache
+C:\Users\vanderwj.KERRIDGECS\Downloads\ADVENT\ADVENT\obj\Debug\ADVENT.exe
+C:\Users\vanderwj.KERRIDGECS\Downloads\ADVENT\ADVENT\obj\Debug\ADVENT.pdb
+C:\Users\vanderwj.KERRIDGECS\Downloads\ADVENT\ADVENT\obj\Debug\ADVENT.exe.config
